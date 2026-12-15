@@ -1,0 +1,710 @@
+[
+ {
+  "id": "s-bunny",
+  "title": "الأَرْنَبُ الصَّغِيرُ",
+  "category": "animals",
+  "cover": "🐰",
+  "color": "#f9a8d4",
+  "age": "3-6 سنوات",
+  "description": "أرنب صغير يبحث عن جزرة لذيذة.",
+  "coverImage": "pictures/stories/s-bunny/p4-3.webp",
+  "pages": [
+   {
+    "scene": "🐰🏡",
+    "text": "فِي بَيْتٍ صَغِيرٍ، عَاشَ أَرْنَبٌ أَبْيَضُ.",
+    "frames": [
+     "pictures/stories/s-bunny/p1-1.webp",
+     "pictures/stories/s-bunny/p1-2.webp",
+     "pictures/stories/s-bunny/p1-3.webp",
+     "pictures/stories/s-bunny/p1-4.webp"
+    ]
+   },
+   {
+    "scene": "🐰😋",
+    "text": "شَعَرَ الأَرْنَبُ بِالجُوعِ.",
+    "frames": [
+     "pictures/stories/s-bunny/p2-1.webp",
+     "pictures/stories/s-bunny/p2-2.webp",
+     "pictures/stories/s-bunny/p2-3.webp",
+     "pictures/stories/s-bunny/p2-4.webp"
+    ]
+   },
+   {
+    "scene": "🐰🌳🌳",
+    "text": "ذَهَبَ إِلَى الحَدِيقَةِ يَبْحَثُ عَنْ طَعَامٍ.",
+    "frames": [
+     "pictures/stories/s-bunny/p3-1.webp",
+     "pictures/stories/s-bunny/p3-2.webp",
+     "pictures/stories/s-bunny/p3-3.webp",
+     "pictures/stories/s-bunny/p3-4.webp"
+    ]
+   },
+   {
+    "scene": "🐰🥕",
+    "text": "وَجَدَ جَزَرَةً كَبِيرَةً بُرْتُقَالِيَّةً.",
+    "frames": [
+     "pictures/stories/s-bunny/p4-1.webp",
+     "pictures/stories/s-bunny/p4-2.webp",
+     "pictures/stories/s-bunny/p4-3.webp",
+     "pictures/stories/s-bunny/p4-4.webp"
+    ]
+   },
+   {
+    "scene": "🐰🐢",
+    "text": "رَأَى سُلَحْفَاةً جَائِعَةً، فَأَعْطَاهَا نِصْفَ الجَزَرَةِ.",
+    "frames": [
+     "pictures/stories/s-bunny/p5-1.webp",
+     "pictures/stories/s-bunny/p5-2.webp",
+     "pictures/stories/s-bunny/p5-3.webp",
+     "pictures/stories/s-bunny/p5-4.webp"
+    ]
+   },
+   {
+    "scene": "🐰❤️🐢",
+    "text": "فَرِحَتِ السُّلَحْفَاةُ، وَصَارَا صَدِيقَيْنِ.",
+    "frames": [
+     "pictures/stories/s-bunny/p6-1.webp",
+     "pictures/stories/s-bunny/p6-2.webp",
+     "pictures/stories/s-bunny/p6-3.webp",
+     "pictures/stories/s-bunny/p6-4.webp"
+    ]
+   }
+  ],
+  "theme": "FRIENDSHIP",
+  "lengthLabel": "قِصَّة قَصِيرَة",
+  "moral": "الْمُشَارَكَةُ تَصْنَعُ الصَّدَاقَةَ.",
+  "questions": [
+   {
+    "id": "s-bunny_q1",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَاذَا وَجَدَ الْأَرْنَبُ فِي الْحَدِيقَةِ؟",
+    "options": [
+     "تُفَّاحَةً حَمْرَاءَ",
+     "جَزَرَةً كَبِيرَةً",
+     "سَمَكَةً صَغِيرَةً"
+    ],
+    "correctIndex": 1,
+    "explanation": "وَجَدَ الْأَرْنَبُ جَزَرَةً كَبِيرَةً بُرْتُقَالِيَّةً."
+   },
+   {
+    "id": "s-bunny_q2",
+    "type": "TRUE_FALSE",
+    "prompt": "صَحّ أَمْ خَطَأ: أَعْطَى الْأَرْنَبُ نِصْفَ الْجَزَرَةِ لِلسُّلَحْفَاةِ.",
+    "options": [
+     "صَحّ",
+     "خَطَأ"
+    ],
+    "correctIndex": 0,
+    "explanation": "نَعَمْ، أَعْطَاهَا نِصْفَ الْجَزَرَةِ."
+   },
+   {
+    "id": "s-bunny_q3",
+    "type": "INFERENCE",
+    "prompt": "لِمَاذَا فَرِحَتِ السُّلَحْفَاةُ؟",
+    "options": [
+     "لِأَنَّ الْأَرْنَبَ شَارَكَهَا طَعَامَهُ",
+     "لِأَنَّهَا نَامَتْ",
+     "لِأَنَّهَا ذَهَبَتْ إِلَى الْمَدْرَسَةِ"
+    ],
+    "correctIndex": 0,
+    "explanation": "الْأَرْنَبُ أَعْطَاهَا نِصْفَ الْجَزَرَةِ فَفَرِحَتْ."
+   }
+  ]
+ },
+ {
+  "id": "s-colors",
+  "title": "أَلْوَانُ قَوْسِ قُزَحَ",
+  "category": "colors",
+  "cover": "🌈",
+  "color": "#fbbf24",
+  "age": "3-6 سنوات",
+  "description": "نتعرف على الألوان مع قوس قزح.",
+  "coverImage": "pictures/stories/s-colors/p2-4.webp",
+  "pages": [
+   {
+    "scene": "🌧️",
+    "text": "نَزَلَ المَطَرُ عَلَى المَدِينَةِ.",
+    "frames": [
+     "pictures/stories/s-colors/p1-1.webp",
+     "pictures/stories/s-colors/p1-2.webp",
+     "pictures/stories/s-colors/p1-3.webp",
+     "pictures/stories/s-colors/p1-4.webp"
+    ]
+   },
+   {
+    "scene": "☀️🌈",
+    "text": "ثُمَّ أَشْرَقَتِ الشَّمْسُ، وَظَهَرَ قَوْسُ قُزَحَ.",
+    "frames": [
+     "pictures/stories/s-colors/p2-1.webp",
+     "pictures/stories/s-colors/p2-2.webp",
+     "pictures/stories/s-colors/p2-3.webp",
+     "pictures/stories/s-colors/p2-4.webp"
+    ]
+   },
+   {
+    "scene": "🍎🔴",
+    "text": "الأَحْمَرُ مِثْلُ التُّفَّاحَةِ.",
+    "frames": [
+     "pictures/stories/s-colors/p3-1.webp",
+     "pictures/stories/s-colors/p3-2.webp",
+     "pictures/stories/s-colors/p3-3.webp",
+     "pictures/stories/s-colors/p3-4.webp"
+    ]
+   },
+   {
+    "scene": "🍊🟠",
+    "text": "البُرْتُقَالِيُّ مِثْلُ البُرْتُقَالَةِ.",
+    "frames": [
+     "pictures/stories/s-colors/p4-1.webp",
+     "pictures/stories/s-colors/p4-2.webp",
+     "pictures/stories/s-colors/p4-3.webp",
+     "pictures/stories/s-colors/p4-4.webp"
+    ]
+   },
+   {
+    "scene": "🍋🟡",
+    "text": "الأَصْفَرُ مِثْلُ اللَّيْمُونَةِ.",
+    "frames": [
+     "pictures/stories/s-colors/p5-1.webp",
+     "pictures/stories/s-colors/p5-2.webp",
+     "pictures/stories/s-colors/p5-3.webp",
+     "pictures/stories/s-colors/p5-4.webp"
+    ]
+   },
+   {
+    "scene": "🌳🟢",
+    "text": "الأَخْضَرُ مِثْلُ الشَّجَرَةِ.",
+    "frames": [
+     "pictures/stories/s-colors/p6-1.webp",
+     "pictures/stories/s-colors/p6-2.webp",
+     "pictures/stories/s-colors/p6-3.webp",
+     "pictures/stories/s-colors/p6-4.webp"
+    ]
+   },
+   {
+    "scene": "🌊🔵",
+    "text": "الأَزْرَقُ مِثْلُ البَحْرِ.",
+    "frames": [
+     "pictures/stories/s-colors/p7-1.webp",
+     "pictures/stories/s-colors/p7-2.webp",
+     "pictures/stories/s-colors/p7-3.webp",
+     "pictures/stories/s-colors/p7-4.webp"
+    ]
+   }
+  ],
+  "theme": "NATURE",
+  "lengthLabel": "قِصَّة قَصِيرَة",
+  "moral": "الطَّبِيعَةُ مَلِيئَةٌ بِالْأَلْوَانِ الْجَمِيلَةِ.",
+  "questions": [
+   {
+    "id": "s-colors_q1",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَاذَا ظَهَرَ بَعْدَ الْمَطَرِ؟",
+    "options": [
+     "ثَلْجٌ أَبْيَضُ",
+     "نَجْمَةٌ كَبِيرَةٌ",
+     "قَوْسُ قُزَحَ"
+    ],
+    "correctIndex": 2,
+    "explanation": "أَشْرَقَتِ الشَّمْسُ وَظَهَرَ قَوْسُ قُزَحَ."
+   },
+   {
+    "id": "s-colors_q2",
+    "type": "VOCABULARY",
+    "prompt": "أَيُّ شَيْءٍ لَوْنُهُ أَحْمَرُ فِي الْقِصَّةِ؟",
+    "options": [
+     "التُّفَّاحَةُ",
+     "الْبَحْرُ",
+     "الشَّجَرَةُ"
+    ],
+    "correctIndex": 0,
+    "explanation": "الْأَحْمَرُ مِثْلُ التُّفَّاحَةِ."
+   },
+   {
+    "id": "s-colors_q3",
+    "type": "TRUE_FALSE",
+    "prompt": "صَحّ أَمْ خَطَأ: الْأَزْرَقُ مِثْلُ الْبَحْرِ.",
+    "options": [
+     "صَحّ",
+     "خَطَأ"
+    ],
+    "correctIndex": 0,
+    "explanation": "نَعَمْ، هٰذَا مَا جَاءَ فِي الْقِصَّةِ."
+   }
+  ]
+ },
+ {
+  "id": "s-shapes",
+  "title": "شَكْلِي المُفَضَّلُ",
+  "category": "colors",
+  "cover": "🔺",
+  "color": "#34d399",
+  "age": "4-6 سنوات",
+  "description": "دائرة ومربع ومثلث يلعبون معًا.",
+  "coverImage": "pictures/stories/s-shapes/p4-4.webp",
+  "pages": [
+   {
+    "scene": "⚪",
+    "text": "أَنَا دَائِرَةٌ، أَتَدَحْرَجُ مِثْلَ الكُرَةِ.",
+    "frames": [
+     "pictures/stories/s-shapes/p1-1.webp",
+     "pictures/stories/s-shapes/p1-2.webp",
+     "pictures/stories/s-shapes/p1-3.webp",
+     "pictures/stories/s-shapes/p1-4.webp"
+    ]
+   },
+   {
+    "scene": "🟥",
+    "text": "أَنَا مُرَبَّعٌ، لِي أَرْبَعَةُ أَضْلَاعٍ.",
+    "frames": [
+     "pictures/stories/s-shapes/p2-1.webp",
+     "pictures/stories/s-shapes/p2-2.webp",
+     "pictures/stories/s-shapes/p2-3.webp",
+     "pictures/stories/s-shapes/p2-4.webp"
+    ]
+   },
+   {
+    "scene": "🔺",
+    "text": "أَنَا مُثَلَّثٌ، لِي ثَلَاثَةُ أَضْلَاعٍ.",
+    "frames": [
+     "pictures/stories/s-shapes/p3-1.webp",
+     "pictures/stories/s-shapes/p3-2.webp",
+     "pictures/stories/s-shapes/p3-3.webp",
+     "pictures/stories/s-shapes/p3-4.webp"
+    ]
+   },
+   {
+    "scene": "🏠",
+    "text": "اجْتَمَعْنَا مَعًا فَصَنَعْنَا بَيْتًا جَمِيلًا!",
+    "frames": [
+     "pictures/stories/s-shapes/p4-1.webp",
+     "pictures/stories/s-shapes/p4-2.webp",
+     "pictures/stories/s-shapes/p4-3.webp",
+     "pictures/stories/s-shapes/p4-4.webp"
+    ]
+   }
+  ],
+  "theme": "SCHOOL",
+  "lengthLabel": "قِصَّة قَصِيرَة",
+  "moral": "الْأَشْكَالُ الْمُخْتَلِفَةُ تَجْتَمِعُ لِتَصْنَعَ شَيْئًا جَمِيلًا.",
+  "questions": [
+   {
+    "id": "s-shapes_q1",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "كَمْ ضِلْعًا لِلْمُرَبَّعِ؟",
+    "options": [
+     "ثَلَاثَةُ أَضْلَاعٍ",
+     "ضِلْعٌ وَاحِدٌ",
+     "أَرْبَعَةُ أَضْلَاعٍ"
+    ],
+    "correctIndex": 2,
+    "explanation": "قَالَ الْمُرَبَّعُ: لِي أَرْبَعَةُ أَضْلَاعٍ."
+   },
+   {
+    "id": "s-shapes_q2",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "أَيُّ شَكْلٍ يَتَدَحْرَجُ مِثْلَ الْكُرَةِ؟",
+    "options": [
+     "الدَّائِرَةُ",
+     "الْمُثَلَّثُ",
+     "الْمُرَبَّعُ"
+    ],
+    "correctIndex": 0,
+    "explanation": "الدَّائِرَةُ تَتَدَحْرَجُ مِثْلَ الْكُرَةِ."
+   },
+   {
+    "id": "s-shapes_q3",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَاذَا صَنَعَتِ الْأَشْكَالُ مَعًا؟",
+    "options": [
+     "سَيَّارَةً",
+     "بَيْتًا جَمِيلًا",
+     "شَجَرَةً"
+    ],
+    "correctIndex": 1,
+    "explanation": "اجْتَمَعَتِ الْأَشْكَالُ فَصَنَعَتْ بَيْتًا جَمِيلًا."
+   }
+  ]
+ },
+ {
+  "id": "s-honest",
+  "title": "سَامِي الصَّادِقُ",
+  "category": "values",
+  "cover": "🧒",
+  "color": "#60a5fa",
+  "age": "5-8 سنوات",
+  "description": "قصة عن الصدق وقول الحقيقة.",
+  "coverImage": "pictures/stories/s-honest/p5-2.webp",
+  "pages": [
+   {
+    "scene": "🧒⚽",
+    "text": "كَانَ سَامِي يَلْعَبُ بِالكُرَةِ فِي البَيْتِ.",
+    "frames": [
+     "pictures/stories/s-honest/p1-1.webp",
+     "pictures/stories/s-honest/p1-2.webp",
+     "pictures/stories/s-honest/p1-3.webp",
+     "pictures/stories/s-honest/p1-4.webp"
+    ]
+   },
+   {
+    "scene": "💥🏺",
+    "text": "فَجْأَةً، انْكَسَرَتِ المَزْهَرِيَّةُ!",
+    "frames": [
+     "pictures/stories/s-honest/p2-1.webp",
+     "pictures/stories/s-honest/p2-2.webp",
+     "pictures/stories/s-honest/p2-3.webp"
+    ]
+   },
+   {
+    "scene": "🧒😟",
+    "text": "خَافَ سَامِي كَثِيرًا.",
+    "frames": [
+     "pictures/stories/s-honest/p3-1.webp",
+     "pictures/stories/s-honest/p3-2.webp",
+     "pictures/stories/s-honest/p3-3.webp"
+    ]
+   },
+   {
+    "scene": "👩🧒",
+    "text": "لَكِنَّهُ ذَهَبَ إِلَى أُمِّهِ وَقَالَ الحَقِيقَةَ.",
+    "frames": [
+     "pictures/stories/s-honest/p4-1.webp",
+     "pictures/stories/s-honest/p4-2.webp",
+     "pictures/stories/s-honest/p4-3.webp"
+    ]
+   },
+   {
+    "scene": "👩🤗🧒",
+    "text": "قَالَتْ أُمُّهُ: أَنَا فَخُورَةٌ بِكَ لِأَنَّكَ صَادِقٌ.",
+    "frames": [
+     "pictures/stories/s-honest/p5-1.webp",
+     "pictures/stories/s-honest/p5-2.webp",
+     "pictures/stories/s-honest/p5-3.webp"
+    ]
+   }
+  ],
+  "theme": "GOOD_MANNERS",
+  "lengthLabel": "قِصَّة قَصِيرَة",
+  "moral": "الصِّدْقُ يَجْعَلُ النَّاسَ يَفْخَرُونَ بِنَا.",
+  "questions": [
+   {
+    "id": "s-honest_q1",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَاذَا انْكَسَرَ فِي الْبَيْتِ؟",
+    "options": [
+     "النَّافِذَةُ",
+     "الْكُرْسِيُّ",
+     "الْمَزْهَرِيَّةُ"
+    ],
+    "correctIndex": 2,
+    "explanation": "انْكَسَرَتِ الْمَزْهَرِيَّةُ أَثْنَاءَ اللَّعِبِ بِالْكُرَةِ."
+   },
+   {
+    "id": "s-honest_q2",
+    "type": "INFERENCE",
+    "prompt": "لِمَاذَا كَانَتْ أُمُّ سَامِي فَخُورَةً بِهِ؟",
+    "options": [
+     "لِأَنَّهُ قَالَ الْحَقِيقَةَ",
+     "لِأَنَّهُ كَسَرَ الْمَزْهَرِيَّةَ",
+     "لِأَنَّهُ هَرَبَ"
+    ],
+    "correctIndex": 0,
+    "explanation": "قَالَتْ: أَنَا فَخُورَةٌ بِكَ لِأَنَّكَ صَادِقٌ."
+   },
+   {
+    "id": "s-honest_q3",
+    "type": "TRUE_FALSE",
+    "prompt": "صَحّ أَمْ خَطَأ: أَخْفَى سَامِي مَا حَدَثَ.",
+    "options": [
+     "صَحّ",
+     "خَطَأ"
+    ],
+    "correctIndex": 1,
+    "explanation": "بَلْ ذَهَبَ إِلَى أُمِّهِ وَقَالَ الْحَقِيقَةَ."
+   }
+  ]
+ },
+ {
+  "id": "s-share",
+  "title": "لُعْبَةُ لَيْلَى",
+  "category": "values",
+  "cover": "🧸",
+  "color": "#f472b6",
+  "age": "4-7 سنوات",
+  "description": "ليلى تتعلم متعة المشاركة.",
+  "coverImage": "pictures/stories/s-share/p5-3.webp",
+  "pages": [
+   {
+    "scene": "👧🧸",
+    "text": "عِنْدَ لَيْلَى دُبٌّ جَمِيلٌ.",
+    "frames": [
+     "pictures/stories/s-share/p1-1.webp",
+     "pictures/stories/s-share/p1-2.webp",
+     "pictures/stories/s-share/p1-3.webp"
+    ]
+   },
+   {
+    "scene": "👧👦",
+    "text": "جَاءَ أَخُوهَا وَأَرَادَ أَنْ يَلْعَبَ.",
+    "frames": [
+     "pictures/stories/s-share/p2-1.webp",
+     "pictures/stories/s-share/p2-2.webp",
+     "pictures/stories/s-share/p2-3.webp"
+    ]
+   },
+   {
+    "scene": "👧🤔",
+    "text": "فَكَّرَتْ لَيْلَى قَلِيلًا.",
+    "frames": [
+     "pictures/stories/s-share/p3-1.webp",
+     "pictures/stories/s-share/p3-2.webp",
+     "pictures/stories/s-share/p3-3.webp"
+    ]
+   },
+   {
+    "scene": "👧🧸👦",
+    "text": "ثُمَّ قَالَتْ: تَعَالَ نَلْعَبْ مَعًا!",
+    "frames": [
+     "pictures/stories/s-share/p4-1.webp",
+     "pictures/stories/s-share/p4-2.webp",
+     "pictures/stories/s-share/p4-3.webp"
+    ]
+   },
+   {
+    "scene": "😄😄",
+    "text": "المُشَارَكَةُ تَجْعَلُ اللَّعِبَ أَجْمَلَ.",
+    "frames": [
+     "pictures/stories/s-share/p5-1.webp",
+     "pictures/stories/s-share/p5-2.webp",
+     "pictures/stories/s-share/p5-3.webp"
+    ]
+   }
+  ],
+  "theme": "FAMILY",
+  "lengthLabel": "قِصَّة قَصِيرَة",
+  "moral": "الْمُشَارَكَةُ تَجْعَلُ اللَّعِبَ أَجْمَلَ.",
+  "questions": [
+   {
+    "id": "s-share_q1",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَاذَا كَانَ عِنْدَ لَيْلَى؟",
+    "options": [
+     "قِطَّةٌ صَغِيرَةٌ",
+     "دُبٌّ جَمِيلٌ",
+     "كُرَةٌ حَمْرَاءُ"
+    ],
+    "correctIndex": 1,
+    "explanation": "عِنْدَ لَيْلَى دُبٌّ جَمِيلٌ."
+   },
+   {
+    "id": "s-share_q2",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "مَاذَا قَالَتْ لَيْلَى لِأَخِيهَا؟",
+    "options": [
+     "اذْهَبْ بَعِيدًا",
+     "هٰذَا لِي وَحْدِي",
+     "تَعَالَ نَلْعَبْ مَعًا"
+    ],
+    "correctIndex": 2,
+    "explanation": "قَالَتْ لَيْلَى: تَعَالَ نَلْعَبْ مَعًا!"
+   },
+   {
+    "id": "s-share_q3",
+    "type": "INFERENCE",
+    "prompt": "مَاذَا نَتَعَلَّمُ مِنْ لَيْلَى؟",
+    "options": [
+     "أَنْ نُشَارِكَ أَلْعَابَنَا",
+     "أَنْ نُخْفِيَ أَلْعَابَنَا",
+     "أَنْ نَبْكِيَ"
+    ],
+    "correctIndex": 0,
+    "explanation": "الْمُشَارَكَةُ تَجْعَلُ اللَّعِبَ أَجْمَلَ."
+   }
+  ]
+ },
+ {
+  "id": "s-bee",
+  "title": "النَّحْلَةُ النَّشِيطَةُ",
+  "category": "animals",
+  "cover": "🐝",
+  "color": "#facc15",
+  "age": "4-7 سنوات",
+  "description": "نحلة تعمل بجد لتصنع العسل.",
+  "coverImage": "pictures/stories/s-bee/p3-3.webp",
+  "pages": [
+   {
+    "scene": "🐝☀️",
+    "text": "اسْتَيْقَظَتِ النَّحْلَةُ مَعَ الشَّمْسِ.",
+    "frames": [
+     "pictures/stories/s-bee/p1-1.webp",
+     "pictures/stories/s-bee/p1-2.webp",
+     "pictures/stories/s-bee/p1-3.webp"
+    ]
+   },
+   {
+    "scene": "🐝🌸",
+    "text": "طَارَتْ مِنْ زَهْرَةٍ إِلَى زَهْرَةٍ.",
+    "frames": [
+     "pictures/stories/s-bee/p2-1.webp",
+     "pictures/stories/s-bee/p2-2.webp",
+     "pictures/stories/s-bee/p2-3.webp"
+    ]
+   },
+   {
+    "scene": "🐝🍯",
+    "text": "جَمَعَتِ الرَّحِيقَ وَصَنَعَتِ العَسَلَ.",
+    "frames": [
+     "pictures/stories/s-bee/p3-1.webp",
+     "pictures/stories/s-bee/p3-2.webp",
+     "pictures/stories/s-bee/p3-3.webp"
+    ]
+   },
+   {
+    "scene": "🐻🍯",
+    "text": "قَالَ الدُّبُّ: شُكْرًا أَيَّتُهَا النَّحْلَةُ!",
+    "frames": [
+     "pictures/stories/s-bee/p4-1.webp",
+     "pictures/stories/s-bee/p4-2.webp",
+     "pictures/stories/s-bee/p4-3.webp"
+    ]
+   }
+  ],
+  "theme": "ANIMALS",
+  "lengthLabel": "قِصَّة قَصِيرَة",
+  "moral": "الْعَمَلُ بِنَشَاطٍ يُفِيدُ الْجَمِيعَ.",
+  "questions": [
+   {
+    "id": "s-bee_q1",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَاذَا صَنَعَتِ النَّحْلَةُ؟",
+    "options": [
+     "الْخُبْزَ",
+     "الْعَصِيرَ",
+     "الْعَسَلَ"
+    ],
+    "correctIndex": 2,
+    "explanation": "جَمَعَتِ الرَّحِيقَ وَصَنَعَتِ الْعَسَلَ."
+   },
+   {
+    "id": "s-bee_q2",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَنْ شَكَرَ النَّحْلَةَ؟",
+    "options": [
+     "الدُّبُّ",
+     "الْأَرْنَبُ",
+     "الْعُصْفُورُ"
+    ],
+    "correctIndex": 0,
+    "explanation": "قَالَ الدُّبُّ: شُكْرًا أَيَّتُهَا النَّحْلَةُ!"
+   },
+   {
+    "id": "s-bee_q3",
+    "type": "TRUE_FALSE",
+    "prompt": "صَحّ أَمْ خَطَأ: طَارَتِ النَّحْلَةُ مِنْ زَهْرَةٍ إِلَى زَهْرَةٍ.",
+    "options": [
+     "صَحّ",
+     "خَطَأ"
+    ],
+    "correctIndex": 0,
+    "explanation": "نَعَمْ، طَارَتْ مِنْ زَهْرَةٍ إِلَى زَهْرَةٍ."
+   }
+  ]
+ },
+ {
+  "id": "s-fish",
+  "title": "سَمَكَةٌ تَبْحَثُ عَنْ صَدِيقٍ",
+  "category": "interactive",
+  "cover": "🐠",
+  "color": "#22d3ee",
+  "age": "3-6 سنوات",
+  "description": "قصة تفاعلية: اضغط على الكلمات لتسمعها.",
+  "coverImage": "pictures/stories/s-fish/p5-1.webp",
+  "pages": [
+   {
+    "scene": "🐠🌊",
+    "text": "فِي البَحْرِ الأَزْرَقِ سَمَكَةٌ صَغِيرَةٌ.",
+    "frames": [
+     "pictures/stories/s-fish/p1-1.webp",
+     "pictures/stories/s-fish/p1-2.webp",
+     "pictures/stories/s-fish/p1-3.webp"
+    ]
+   },
+   {
+    "scene": "🐠🐙",
+    "text": "سَأَلَتِ الأُخْطُبُوطَ: هَلْ تَكُونُ صَدِيقِي؟",
+    "frames": [
+     "pictures/stories/s-fish/p2-1.webp",
+     "pictures/stories/s-fish/p2-2.webp",
+     "pictures/stories/s-fish/p2-3.webp"
+    ]
+   },
+   {
+    "scene": "🐙💤",
+    "text": "كَانَ الأُخْطُبُوطُ نَائِمًا.",
+    "frames": [
+     "pictures/stories/s-fish/p3-1.webp",
+     "pictures/stories/s-fish/p3-2.webp",
+     "pictures/stories/s-fish/p3-3.webp"
+    ]
+   },
+   {
+    "scene": "🐠🐢",
+    "text": "سَأَلَتِ السُّلَحْفَاةَ، فَقَالَتْ: نَعَمْ!",
+    "frames": [
+     "pictures/stories/s-fish/p4-1.webp",
+     "pictures/stories/s-fish/p4-2.webp",
+     "pictures/stories/s-fish/p4-3.webp"
+    ]
+   },
+   {
+    "scene": "🐠🐢🎉",
+    "text": "سَبَحَتَا مَعًا فِي البَحْرِ.",
+    "frames": [
+     "pictures/stories/s-fish/p5-1.webp",
+     "pictures/stories/s-fish/p5-2.webp",
+     "pictures/stories/s-fish/p5-3.webp"
+    ]
+   }
+  ],
+  "theme": "ANIMALS",
+  "lengthLabel": "قِصَّة قَصِيرَة",
+  "moral": "الصَّدِيقُ الطَّيِّبُ يَسْتَحِقُّ الْبَحْثَ عَنْهُ.",
+  "questions": [
+   {
+    "id": "s-fish_q1",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَنْ كَانَ نَائِمًا؟",
+    "options": [
+     "الْأُخْطُبُوطُ",
+     "السُّلَحْفَاةُ",
+     "السَّمَكَةُ"
+    ],
+    "correctIndex": 0,
+    "explanation": "كَانَ الْأُخْطُبُوطُ نَائِمًا."
+   },
+   {
+    "id": "s-fish_q2",
+    "type": "CHARACTER_EVENT",
+    "prompt": "مَنْ صَارَتْ صَدِيقَةَ السَّمَكَةِ؟",
+    "options": [
+     "الْأُخْطُبُوطُ",
+     "السُّلَحْفَاةُ",
+     "الدُّبُّ"
+    ],
+    "correctIndex": 1,
+    "explanation": "قَالَتِ السُّلَحْفَاةُ: نَعَمْ!"
+   },
+   {
+    "id": "s-fish_q3",
+    "type": "TRUE_FALSE",
+    "prompt": "صَحّ أَمْ خَطَأ: سَبَحَتِ السَّمَكَةُ وَالسُّلَحْفَاةُ مَعًا.",
+    "options": [
+     "صَحّ",
+     "خَطَأ"
+    ],
+    "correctIndex": 0,
+    "explanation": "نَعَمْ، سَبَحَتَا مَعًا فِي الْبَحْرِ."
+   }
+  ]
+ }
+]

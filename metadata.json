@@ -1,0 +1,6 @@
+{
+  "name": "BROTES",
+  "description": "Multilingual interactive learning platform for children in Arabic, French, Spanish, English, and Mathematics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
